@@ -1,0 +1,8 @@
+{
+  "tasks": {
+    "check": "deno check extensions/models/agent_sdk_runner.ts",
+    "lint": "deno lint extensions/models/",
+    "test": "deno test --allow-read --allow-write --allow-env --allow-net --allow-run --allow-sys extensions/models/"
+  },
+  "lint": { "rules": { "exclude": ["no-import-prefix"] } }
+}

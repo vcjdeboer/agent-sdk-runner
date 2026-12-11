@@ -1,0 +1,18 @@
+manifestVersion: 1
+name: "@vcjdeboer/agent-sdk-runner"
+version: "2026.12.11.1"
+license: "MIT"
+description: "Run Claude Code turns through the Claude Agent SDK. A drop-in for the `run` method of @swamp/agent-runner: the same inputs and the same `runResult`, so workflows written for agent-runner (such as @vcjdeboer/session-agent's start/ask) run unchanged with a behavior of this type as their runner. The SDK drives one exact, checksum-verified Claude Code version (`version`). Usage through the Agent SDK is billed as Agent SDK usage, so organization credits that cover the Agent SDK apply; the `claude` CLI started directly is billed as Claude Code."
+repository: "https://github.com/vcjdeboer/agent-sdk-runner"
+
+models:
+  - agent_sdk_runner.ts
+
+additionalFiles:
+  - README.md
+  - LICENSE.md
+
+labels:
+  - agents
+  - claude-code
+  - agent-sdk
